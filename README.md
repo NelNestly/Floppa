@@ -20,6 +20,6 @@
   </style>
 </head>
 <body>
-  <img src="../../../floppa.jpg" alt="Floppa" />
+  <img src="https://i.pinimg.com/736x/03/82/b0/0382b061af5094844af16c13909bdedf.jpg" alt="Floppa" />
 </body>
 </html>
