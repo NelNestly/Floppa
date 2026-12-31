@@ -1,25 +1,12 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Assistente Virtual</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #111;
+export default {
+  async fetch(request) {
+    const url = new URL(request.url);
+    const imgUrl = "https://i.pinimg.com/736x/03/82/b0/0382b061af5094844af16c13909bdedf.jpg";
+
+    if (url.pathname === "/app/assistente/7788999665555" || url.pathname === "/app/assistente/7788999665555/") {
+      return Response.redirect(imgUrl, 302);
     }
-    img {
-      max-width: 92vw;
-      max-height: 85vh;
-      border-radius: 12px;
-    }
-  </style>
-</head>
-<body>
-  <img src="https://i.pinimg.com/736x/03/82/b0/0382b061af5094844af16c13909bdedf.jpg" alt="Floppa" />
-</body>
-</html>
+
+    return new Response("Not found", { status: 404 });
+  },
+};
